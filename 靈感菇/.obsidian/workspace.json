@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "597d6d00a4e7926e",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2ef0539c8169dfb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4fd09d4a85e5db62",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "圖片/Pasted image 20261029221922.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261029221922"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6a84c57cac84f568",
+    "type": "split",
+    "children": [
+      {
+        "id": "a913b1d9fd370a33",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9ebab81aa1906e55",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "檔案瀏覽器"
+            }
+          },
+          {
+            "id": "d29404b8f60de5d2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜尋"
+            }
+          },
+          {
+            "id": "e6606d9e18f5f471",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "書籤"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "64847bf6be277a64",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ca20cbb787a6f87",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dcd304fa0270fd25",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "未命名 1.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "未命名 1 的反向連結"
+            }
+          },
+          {
+            "id": "15e6c1e9827d348b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "未命名 1.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "未命名 1 的對外連結"
+            }
+          },
+          {
+            "id": "2ede73fb60459cce",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "標籤"
+            }
+          },
+          {
+            "id": "0d7a06b67fe317f9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "所有屬性"
+            }
+          },
+          {
+            "id": "38d7826eded38b32",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "未命名 1.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "未命名 1 的大綱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:開啟快速切換": false,
+      "graph:查看關聯圖": false,
+      "canvas:建立新畫布": false,
+      "daily-notes:開啟今天的每日筆記": false,
+      "templates:插入模板": false,
+      "command-palette:開啟命令面板": false,
+      "bases:建立新的 base": false,
+      "remotely-save:Remotely Save": false
+    }
+  },
+  "active": "9ebab81aa1906e55",
+  "lastOpenFiles": [
+    "線性代數/第四章/4.線性算子.md",
+    "線性代數/第二章/1.矩陣乘法.md",
+    "線性代數/第二章/2.可逆性與基本矩陣.md",
+    "線性代數/第二章/3.反矩陣.md",
+    "線性代數/第二章/4.LU分解.md",
+    "線性代數/第二章/5-1.線性變換.md",
+    "線性代數/第二章/5-2.常見變換.md",
+    "線性代數/第二章/6.線性變換的合成與可逆性.md",
+    "線性代數/第三章/1.餘因子展開.md",
+    "線性代數/第三章/2.行列式的性質.md",
+    "線性代數/第四章/2.基底與維度.md",
+    "圖片/Pasted image 20261029221922.png",
+    "線性代數/第四章/3.座標系統.md",
+    "圖片/Pasted image 20261029165308.png",
+    "線性代數/第四章/1.子空間.md",
+    "java/1.基本.md",
+    "java/注意.md",
+    "java/3.繼承.md",
+    "java/2.類別.md",
+    "java/4.抽象類別.md",
+    "java/內建鏈結串列.md",
+    "C++/4.class.md",
+    "線性代數/第一章/5.線性獨立和線性相依.md",
+    "線性代數/第一章/3.線性方程組.md",
+    "線性代數/第一章/4.高斯消去法、rank、零消.md",
+    "線性代數/第一章/1.常見矩陣和跡數.md",
+    "線性代數/第一章/2.線性組合和行展開.md",
+    "線性代數/第四章",
+    "基礎電子學/基礎",
+    "基礎電子學",
+    "線性代數/第三章",
+    "圖片/Pasted image 20261017133151.png",
+    "圖片/Pasted image 20261017132301.png",
+    "圖片/Pasted image 20261016235806.png",
+    "圖片/Pasted image 20261010141444.png",
+    "圖片/Pasted image 20261011152925.png",
+    "圖片/Pasted image 20261011145517.png",
+    "圖片/Pasted image 20261011144733.png",
+    "圖片/Pasted image 20261010161522.png",
+    "線性代數/第二章",
+    "第一章",
+    "java",
+    "線性代數/第一章",
+    "線性代數",
+    "機率/集合",
+    "未命名.canvas",
+    "未命名 1.canvas",
+    "未命名 2.canvas"
+  ]
+}
