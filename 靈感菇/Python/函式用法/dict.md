@@ -10,7 +10,7 @@ for i, k in enumerate(s, start=0): 預設0
 4, w
 ```
 
-![[Pasted image 20260720163104.png]]
+![[../../images/Pasted image 20260720163104.png]]
 ```
 count[c] = 1 + count.get(c, 0) # count[key]對應值 = 1 + count.get(key, default)
 如果沒有鍵 就取預設值 
