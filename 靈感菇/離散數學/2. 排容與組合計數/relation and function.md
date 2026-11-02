@@ -9,7 +9,7 @@ A * B != B * A
 **關係（Relation） $\mathscr{R}$：** $A \times B$ 的**任意子集合**（$\mathscr{R} \subseteq A \times B$） = 一坨有序對
 關係總數: $2^{mn}$
 
-![[../../images/Pasted image 20260724000425.png|697]]
+![](../../images/Pasted%20image%2020260724000425.png)
 ![](../../images/Pasted%20image%2020260807153417.png)
 ![](../../images/Pasted%20image%2020260807154137.png)
 ![](../../images/Pasted%20image%2020260807154628.png)
