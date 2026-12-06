@@ -8,63 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b0006f070cfd9fe0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "靈感菇/機率/5.cdf、pdf 題目.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "5.cdf、pdf 題目"
-            }
-          },
-          {
-            "id": "feacf0b61e2b3ad3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "靈感菇/java/1.基本.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1.基本"
-            }
-          },
-          {
-            "id": "6d7c4a5cb3858aac",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "靈感菇/基礎電子學/公式+題目/公式.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "公式"
-            }
-          },
-          {
-            "id": "7a7359c02d7078e1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "靈感菇/機率/7.期望值.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "7.期望值"
-            }
-          },
-          {
-            "id": "df8aab1660b9f443",
+            "id": "9468e1d7d01b243f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -76,9 +20,205 @@
               "icon": "lucide-file",
               "title": "8.變異數和共變異數"
             }
+          },
+          {
+            "id": "1464ffe80e5f2e43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/機率/9.常見的離散rv.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "9.常見的離散rv"
+            }
+          },
+          {
+            "id": "b00052a8e0be9cd5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/學習framework.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "學習framework"
+            }
+          },
+          {
+            "id": "5da50120de3961ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/ai ppt.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ai ppt"
+            }
+          },
+          {
+            "id": "aa8c97005bb2e84a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/線性代數/第六章/1.向量的幾何.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.向量的幾何"
+            }
+          },
+          {
+            "id": "c913c7f4a3046a90",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/線性代數/第六章/2.正交向量、正交化、QR分解.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2.正交向量、正交化、QR分解"
+            }
+          },
+          {
+            "id": "f3f6d5faf1ed184a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/線性代數/第六章/3.正交補餘、正交分解定理.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3.正交補餘、正交分解定理"
+            }
+          },
+          {
+            "id": "91c7cc376e009aac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/機率/9.常見的離散rv.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "9.常見的離散rv"
+            }
+          },
+          {
+            "id": "f805e5ac525ecd29",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/機率/10.離散rv題目.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10.離散rv題目"
+            }
+          },
+          {
+            "id": "b0fbbad315b54730",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/機率/11.連續型rv Gamma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "11.連續型rv Gamma"
+            }
+          },
+          {
+            "id": "c949f3c8385a2704",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/java/6.1 Swing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "6.1 Swing"
+            }
+          },
+          {
+            "id": "aa1ea471b776058a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/java/6.2 最外層視窗 JFrame.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "6.2 最外層視窗 JFrame"
+            }
+          },
+          {
+            "id": "0bae9ce4ec66210d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/java/6.2 最外層視窗 JFrame.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "6.2 最外層視窗 JFrame"
+            }
+          },
+          {
+            "id": "a23c921571f42d6b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/java/7.Swing 繪圖.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "7.Swing 繪圖"
+            }
+          },
+          {
+            "id": "72072da4df4ede8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "靈感菇/java/7.Swing 繪圖.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "7.Swing 繪圖"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -245,43 +385,46 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "df8aab1660b9f443",
+  "active": "72072da4df4ede8f",
   "lastOpenFiles": [
-    "靈感菇/機率/7.期望值.md",
+    "靈感菇/java/6.3 承載元件 JPanel.md",
+    "靈感菇/java/6.1 Swing.md",
+    "靈感菇/java/7.Swing 繪圖.md",
+    "靈感菇/java/6.2 最外層視窗 JFrame.md",
+    "靈感菇/java/8.滑鼠事件.md",
+    "Pasted image 20261206184935.png",
+    "Pasted image 20261206184907.png",
+    "Pasted image 20261206172534.png",
+    "靈感菇/機率/11.連續型rv Gamma.md",
+    "靈感菇/機率/10.離散rv題目.md",
+    "靈感菇/機率/9.常見的離散rv.md",
     "靈感菇/機率/8.變異數和共變異數.md",
-    "Pasted image 20261121140134.png",
-    "Pasted image 20261121140131.png",
-    "Pasted image 20261121135253.png",
-    "靈感菇/機率/3.機率.md",
-    "靈感菇/基礎電子學/公式+題目/公式.md",
-    "靈感菇/基礎電子學/公式+題目",
-    "靈感菇/基礎電子學/基礎/元件.md",
-    "靈感菇/java/1.基本.md",
-    "Pasted image 20261109003910.png",
-    "Pasted image 20261109003856.png",
-    "Pasted image 20261109000929.png",
-    "Pasted image 20261109000749.png",
-    "靈感菇/java/2.類別.md",
-    "靈感菇/java/注意.md",
-    "靈感菇/java/內建鏈結串列.md",
-    "靈感菇/java/5.例外處理.md",
-    "靈感菇/java/4.抽象類別.md",
-    "靈感菇/java/3.繼承.md",
-    "靈感菇/images/Pasted image 20261108164758.png",
-    "靈感菇/images/Pasted image 20261108163740.png",
-    "靈感菇/images/Pasted image 20261108163729.png",
-    "靈感菇/C++/2.陣列、字串.md",
-    "靈感菇/機率/5.cdf、pdf 題目.md",
-    "靈感菇/機率/6.多變量降級單變量.md",
-    "靈感菇/機率/4.隨機變數和隨機向量.md",
-    "靈感菇/機率/2.函數.md",
-    "靈感菇/機率/1.集合.md",
-    "靈感菇/線性代數/第四章/4.線性算子.md",
-    "靈感菇/線性代數/第四章/3.座標系統.md",
+    "靈感菇/機率/7.期望值.md",
+    "靈感菇/線性代數/第六章/4.最小平方近似.md",
+    "靈感菇/線性代數/第六章/3.正交補餘、正交分解定理.md",
+    "靈感菇/線性代數/第三章/2.行列式的性質.md",
+    "靈感菇/線性代數/第三章/1.餘因子展開.md",
+    "靈感菇/線性代數/第二章/6.線性變換的合成與可逆性.md",
     "靈感菇/線性代數/第二章/5-2.常見變換.md",
     "靈感菇/線性代數/第二章/5-1.線性變換.md",
-    "靈感菇/線性代數/第三章/2.行列式的性質.md",
-    "靈感菇/線性代數/第四章/1.子空間.md",
-    "靈感菇/線性代數/第四章/2.基底與維度.md"
+    "靈感菇/線性代數/第二章/4.LU分解.md",
+    "靈感菇/線性代數/第二章/3.反矩陣.md",
+    "靈感菇/線性代數/第二章/2.可逆性與基本矩陣.md",
+    "靈感菇/線性代數/第一章/4.高斯消去法、rank、零消.md",
+    "靈感菇/線性代數/第一章/3.線性方程組.md",
+    "靈感菇/線性代數/第一章/2.線性組合和行展開.md",
+    "靈感菇/線性代數/第一章/1.常見矩陣和跡數.md",
+    "靈感菇/線性代數/第四章/4.線性算子.md",
+    "靈感菇/線性代數/第四章/3.座標系統.md",
+    "Pasted image 20261203234303.png",
+    "Pasted image 20261203231907.png",
+    "靈感菇/線性代數/第六章",
+    "靈感菇/images/Pasted image 20261109003856.png",
+    "靈感菇/images/Pasted image 20261122151219.png",
+    "靈感菇/線性代數/第五章",
+    "靈感菇/images/Pasted image 20261121140134.png",
+    "靈感菇/images/Pasted image 20261121140131.png",
+    "靈感菇/images/Pasted image 20261121135253.png",
+    "靈感菇/基礎電子學/公式+題目"
   ]
 }
